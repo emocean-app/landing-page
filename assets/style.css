@@ -1,0 +1,19 @@
+/* Import Quicksand from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+body {
+  font-family: "Quicksand", sans-serif;
+}
+
+#navbar {
+  transition: all 0.4s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.button {
+  background-color: rgb(15, 29, 56);
+  border-radius: 48px;
+  color: white;
+  padding: 14px 28px;
+  font-weight: 500;
+}
