@@ -8,7 +8,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-gray-50 text-black">
   <!-- Header -->
   <header class="fixed w-full top-2 left-0 z-50">
     <div id="navbar" class="py-3 flex justify-between items-center max-w-5xl mx-auto bg-transparent">
@@ -27,39 +27,65 @@
   </header>
 
   <!-- Hero Section -->
-  <section class="text-center py-32 bg-gradient-to-b from-[#e1908d] to-[#fecc6b]">
-    <div>
-      <p class="text-2xl md:text-5xl/snug font-bold mb-4">Reflect deeper. <br> Discover what’s beneath the surface.</p>
+  <section class="relative text-center py-32 bg-gradient-to-b from-[#e1908d] to-[#fecc6b]">
+    <div class="relative z-20">
+      <div>
+        <p class="text-2xl md:text-5xl/snug font-bold mb-4">Reflect deeper. <br> Discover what’s beneath the surface.</p>
+      </div>
+      <p class="text-lg md:text-xl mb-6">Take a moment each day to check in, set your direction, and uncover the emotions guiding your journey.</p>
+      <a href="#contact" class="button">
+        Start Journaling
+      </a>
     </div>
-    <p class="text-lg md:text-xl mb-6">Take a moment each day to check in, set your direction, and uncover the emotions guiding your journey.</p>
-    <a href="#contact" class="button">
-      Start Journaling
-    </a>
+
+    <div class="absolute left-0 bottom-0">
+      <img src="assets/image/Island.svg" alt="island">
+    </div>
+    <div class="absolute right-0 bottom-0">
+      <img src="assets/image/Fisherman.svg" alt="fisherman">
+    </div>
+    <div class="absolute top-32 left-72">
+      <img src="assets/image/Cloud L.svg" alt="cloud">
+    </div>
+    <div class="absolute top-32 right-44">
+      <img src="assets/image/Cloud L.svg" alt="cloud">
+    </div>
+    <div class="absolute bottom-52 -left-14">
+      <img src="assets/image/Cloud L.svg" alt="cloud">
+    </div>
   </section>
 
-  <!-- Features Section -->
-  <section id="features" class="max-w-5xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-8">
-    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-      <h3 class="text-xl font-semibold mb-2">⚡ Fast</h3>
-      <p>Optimized for performance and SEO out of the box.</p>
-    </div>
-    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-      <h3 class="text-xl font-semibold mb-2">📱 Responsive</h3>
-      <p>Looks great on any device without writing media queries.</p>
-    </div>
-    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-      <h3 class="text-xl font-semibold mb-2">🎨 Customizable</h3>
-      <p>Style your brand easily with Tailwind utilities.</p>
+  <!-- Why Section -->
+  <section id="why" class="px-4 pt-16 bg-[#1D1932]">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="text-white md:order-1 order-2">
+          <p class="md:text-5xl/snug text-2xl font-semibold mb-2">Our emotions are like the ocean</p>
+          <p class="leading-loose">Sometimes calm, sometimes stormy. Most of the time, they stay hidden below the surface. This app helps you bring them to light through daily journaling, weekly reflection, and mindful goal-setting.</p>
+        </div>
+        <div class="order-1 md:order-2">
+          <img src="assets/image/Illustrasi Why.svg" alt="fish">
+        </div>
+      </div>
+      <img src="assets/image/Bottom Shillouette.svg" alt="background bottom" class="w-full">
     </div>
   </section>
 
-  <!-- About Section -->
-  <section id="about" class="bg-gray-100 py-16">
-    <div class="max-w-4xl mx-auto px-4 text-center">
-      <h3 class="text-3xl font-bold mb-4">About Us</h3>
-      <p class="text-lg text-gray-700">
-        We help creators and businesses build stunning landing pages quickly with minimal effort.
+  <!-- Feature Section -->
+  <section id="feature" class="bg-[#2A346B] py-16">
+    <div class="max-w-5xl mx-auto px-4 text-center text-white mt-12">
+      <h3 class="text-2xl md:text-5xl/snug font-semibold mb-4">From scattered thoughts to mindful clarity</h3>
+      <p class="text-lg">
+        This app is more than just journaling. It’s a mindful companion that helps you:
       </p>
+
+      <!-- feature 1 -->
+       <div class="rounded-3xl md:grid-cols-2 grid overflow-hidden bg-blue-400 mt-16">
+        <p class="text-2xl leading-normal py-56 px-4 md:px md:pl-20 text-left">Every day, throw your line into the Emocean. See what fish (emotions) you catch today!</p>
+        <div class="relative h-full">
+          <img src="assets/image/Feature 1.png" alt="feature 1" class="md:absolute md:top-24 md:px-12">
+        </div>
+       </div>
     </div>
   </section>
 
