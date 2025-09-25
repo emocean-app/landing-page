@@ -10,34 +10,45 @@
 </head>
 <body class="bg-gray-50 text-black">
   <!-- Header -->
-  <header class="fixed w-full top-2 left-0 z-50">
-    <div id="navbar" class="py-3 flex justify-between items-center max-w-5xl mx-auto bg-transparent">
+  <header class="fixed w-full md:top-2 top-0 left-0 z-50">
+    <div id="navbar" class="py-3 md:px-0 px-4 flex justify-between items-center max-w-5xl mx-auto md:bg-transparent bg-white">
       <div class="text-xl font-semibold flex items-center">
         <img src="assets/image/logo.png" class="mr-3 rounded-xl" alt="logo emocean" width="36" height="36"><h1>Emocean</h1>
       </div>
+      <!-- Desktop Menu -->
       <nav class="space-x-8 hidden md:block">
         <a href="#home" class="hover:font-bold font-semibold">Home</a>
         <a href="#features" class="hover:font-bold font-semibold">Features</a>
         <a href="#stories" class="hover:font-bold font-semibold">Stories</a>
       </nav>
-      <a href="#download" class="button" aria-label="download">
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-3xl focus:outline-none">
+        ☰
+      </button>
+      <a href="#download" class="button hidden md:block" aria-label="download">
         Download
       </a>
+    </div>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 shadow-lg">
+      <a href="#home" class="block px-4 py-2 hover:bg-gray-100">Home</a>
+      <a href="#features" class="block px-4 py-2 hover:bg-gray-100">Features</a>
+      <a href="#stories" class="block px-4 py-2 hover:bg-gray-100">Stories</a>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="relative text-center py-40 bg-gradient-to-b from-[#e1908d] to-[#fecc6b] overflow-hidden">
-
+  <section id="home" class="relative text-center pt-32 pb-40 bg-gradient-to-b from-[#e1908d] to-[#fecc6b] overflow-hidden">
     <div class="w-full text-center mx-auto">
-      <div class="rounded-full bg-[#FFF4EC] md:w-72 md:h-72 w-40 h-40 left-1/2 md:-bottom-12 bottom-12 transform -translate-x-1/2 absolute shadow-[0_0_30px_rgba(0,0,0,0.25)] shadow-white"></div>
+      <div class="rounded-full bg-[#FFF4EC] md:w-80 md:h-80 w-40 h-40 left-1/2 md:-bottom-4 bottom-12 transform -translate-x-1/2 absolute shadow-[0_0_30px_rgba(0,0,0,0.25)] shadow-white"></div>
     </div>
-    <div class="bg-gradient-to-t from-[#4835A8] to-[#6161AA] absolute w-full bottom-0 left-0 h-32"></div>
-    <div class="relative z-20">
+    <div class="bg-gradient-to-t from-[#4835A8] to-[#6161AA] absolute w-full bottom-0 left-0 h-40"></div>
+    <div class="relative z-20 pt-24 pb-14">
       <div>
         <p class="text-3xl/snug md:text-5xl/snug font-bold mb-4">Reflect deeper. <br> Discover what’s beneath the surface.</p>
       </div>
-      <p class="text-lg md:text-xl mb-14">Take a moment each day to check in, set your direction, and uncover the emotions guiding your journey.</p>
+      <p class="text-lg md:text-xl mb-20">Take a moment each day to check in, set your direction, and uncover the emotions guiding your journey.</p>
       <a href="#contact" class="button">
         Start Journaling
       </a>
@@ -46,14 +57,14 @@
     <div class="absolute left-0 md:bottom-0 bottom-10">
       <img src="assets/image/Island.svg" alt="island" class="md:w-fit w-40">
     </div>
-    <div class="absolute right-0 md:bottom-0 bottom-14">
+    <div class="absolute right-0 md:bottom-8 bottom-14">
       <img src="assets/image/Fisherman.svg" alt="fisherman" class="md:w-fit w-44">
     </div>
     <div class="absolute top-32 left-72">
       <img src="assets/image/Cloud L.svg" alt="cloud" class="md:w-fit h-24">
     </div>
     <div class="absolute top-32 right-44">
-      <img src="assets/image/Cloud L.svg" alt="cloud" class="md:w-fit h-12">
+      <img src="assets/image/Cloud L.svg" alt="cloud" class="md:h-fit h-12">
     </div>
     <div class="absolute bottom-52 -left-14">
       <img src="assets/image/Cloud L.svg" alt="cloud">
@@ -77,7 +88,7 @@
   </section>
 
   <!-- Feature Section -->
-  <section id="feature" class="bg-[#2A346B] py-16">
+  <section id="features" class="bg-[#2A346B] py-16">
     <div class="max-w-5xl mx-auto px-4 text-center text-white mt-12">
       <h3 class="text-2xl md:text-5xl/snug font-semibold mb-4">From scattered thoughts to mindful clarity</h3>
       <p class="text-lg">
@@ -133,7 +144,7 @@
       <img src="assets/image/Bintang2.svg" alt="bintang" class="h-full w-1/2 absolute -bottom-40 right-0">
       <div class="max-w-5xl md:grid-cols-2 grid mx-auto text-white px-8 md:px-0">
         <p class="text-5xl/snug font-semibold mb-4">Growth takes patience.</p>
-        <p class="text-2xl leading-normal text-left">Some days, the waters are calm.<br>
+        <p class="md:text-2xl text-xl leading-normal text-left">Some days, the waters are calm.<br>
           Some days, the waves feel heavy.<br>
           But every reflection brings you closer to understanding yourself.<br>
           <br />
@@ -151,33 +162,57 @@
   </section>
 
   <!-- Stories Section -->
-   <section id="stories" class="bg-[#2A346B]">
-    <div class="max-w-5xl bg-white rounded-3xl mx-auto h-72">
-      <div class="card">
-        <img src="" alt="">
-        <h1>tes</h1>
+   <section id="stories" class="bg-[#2A346B] py-12">
+    <div class="max-w-5xl bg-white rounded-3xl mx-auto py-10 my-10 px-8">
+      <p class="text-5xl/snug font-semibold">Stories from the Shore</p>
+      <p class="text-2xl leading-normal">We cast our thoughts out here — may one of them resonate with you.</p>
+      <div class="md:grid-cols-4 grid gap-4 my-8">
+        <div class="flex md:flex-col flex-row">
+          <img src="assets/image/" alt="story" class="rounded-xl mb-4 flex-none w-28 md:w-full mr-3 md:mr-0">
+          <div class="flex flex-col flex-2">
+            <p class="text-xl font-semibold">Getting started Getting started</p>
+            <div class="flex gap-x-2 mt-1">
+              <div class="bg-gray-200 rounded px-2 py-1 text-sm font-semibold">CMS</div>
+              <div class="bg-gray-200 rounded px-2 py-1 text-sm font-semibold">Basics</div>
+            </div>
+            <p class="text-lg text-gray-400">Sep 8, 2025</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-right">
+        <a href="#view" class="rounded-3xl border px-6 py-4 border-black font-semibold cursor-pointer">
+          View All Stories &gt;
+        </a>
       </div>
     </div>
    </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="max-w-4xl mx-auto px-4 py-16 text-center">
-    <h3 class="text-3xl font-bold mb-4">Get in Touch</h3>
-    <form class="space-y-4 max-w-md mx-auto">
-      <input type="text" placeholder="Your Name" class="w-full p-3 border rounded" required />
-      <input type="email" placeholder="Your Email" class="w-full p-3 border rounded" required />
-      <textarea placeholder="Message" class="w-full p-3 border rounded" rows="4" required></textarea>
-      <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700">
-        Send Message
-      </button>
-    </form>
+  <!-- Download Section -->
+  <section id="download" class="bg-gradient-to-b from-[#2A346B] to-[#6346A7]">
+    <div class="max-w-5xl mx-auto flex md:flex-row flex-col md:px-12 px-8 py-16 ">
+      <div class="md:mb-0 mb-12">
+        <p class="md:text-5xl/snug text-4xl font-semibold mb-4 text-white">Ready to reflect on your emocean?</p>
+        <p class="md:text-xl/loose text-xl text-white mb-12">Cast your first line inward. <br>
+        Your emotions are waiting to be discovered.</p>
+        <a href="#contact" class="button">
+          Start Journaling
+        </a>
+      </div>
+      <img src="assets/image/CTA Illsutrasion.svg" alt="emocean apps" class="w-full">
+    </div>
+    <div class="relative md:h-64 h-32">
+      <img src="assets/image/Bottom Shillouette 2.svg" alt="bottom" class="absolute w-full left-0 md:bottom-14 bottom-8">
+      <img src="assets/image/Bottom Sand.svg" alt="bottom" class="absolute w-full left-0 bottom-0">
+      <img src="assets/image/Stone.svg" alt="bottom" class="absolute left-0 md:bottom-8 bottom-2 md:w-fit w-24">
+      <img src="assets/image/Stone.svg" alt="bottom" class="absolute right-0 md:bottom-8 bottom-2 scale-x-[-1] md:w-fit w-24">
+    </div>
   </section>
 
   <!-- Footer -->
   <footer class="bg-[#1D1932] text-white py-12">
-    <div class="max-w-5xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+    <div class="max-w-5xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 md:text-left">
       
-      <div class="order-3 md:order-1 col-span-2">
+      <div class="order-3 md:order-1 md:col-span-2">
         <div class="flex items-center font-semibold">
           <img src="assets/image/logo.png" class="mr-3 rounded-xl" alt="logo emocean" width="36" height="36"><h1>Emocean</h1>
         </div>
@@ -194,7 +229,7 @@
         </ul>
       </div>
 
-      <div class="order-2 md:order-3">
+      <div class="order-2 md:order-3 my-2 md:my-0">
         <h3 class="font-bold text-lg mb-4">Connect</h3>
         <ul class="space-y-2">
           <li><a href="#" class="text-gray-300 hover:text-white">Twitter</a></li>
@@ -210,12 +245,19 @@
     const navbar = document.getElementById("navbar");
     window.addEventListener("scroll", () => {
       if (window.scrollY > 40) {
-        navbar.classList.remove("bg-transparent");
-        navbar.classList.add("bg-white", "shadow", "px-4", "rounded-full");
+        navbar.classList.remove("md:bg-transparent");
+        navbar.classList.add("md:bg-white", "shadow", "md:px-4", "px-4", "md:rounded-full");
       } else {
-          navbar.classList.remove("bg-white", "shadow", "px-4", "rounded-full");
-          navbar.classList.add("bg-transparent");
+          navbar.classList.remove("md:bg-white", "shadow", "md:px-4", "md:rounded-full");
+          navbar.classList.add("md:bg-transparent");
       }
+    });
+
+    // Mobile menu toggle
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
     });
   </script>
 </body>
