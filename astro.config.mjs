@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap'
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://emocean.app',
+  site: 'https://emocean-app.github.io/landing-page/',
   integrations: [sitemap()],
 
   vite: {
