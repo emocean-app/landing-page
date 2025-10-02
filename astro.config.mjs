@@ -7,6 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   site: 'https://emocean-app.github.io/landing-page/',
+  base: '/landing-page/',
   integrations: [sitemap()],
 
   vite: {
