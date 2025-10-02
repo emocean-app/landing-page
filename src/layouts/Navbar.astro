@@ -1,0 +1,76 @@
+---
+import Button from "../components/Button.astro";
+---
+
+<header class="fixed w-full md:top-2 top-0 left-0 z-50">
+  <div
+    id="navbar"
+    class="py-3 md:px-0 px-4 flex justify-between items-center max-w-5xl mx-auto md:bg-transparent bg-white"
+  >
+    <div class="text-xl font-semibold flex items-center">
+      <img
+        src="logo.png"
+        class="mr-3 rounded-xl"
+        alt="logo emocean"
+        width="36"
+        height="36"
+      /><h1>Emocean</h1>
+    </div>
+    <!-- Desktop Menu -->
+    <nav class="space-x-8 hidden md:block">
+      <a href="#home" class="hover:font-bold font-semibold">Home</a>
+      <a href="#features" class="hover:font-bold font-semibold">Features</a>
+      <a href="#stories" class="hover:font-bold font-semibold">Stories</a>
+    </nav>
+    <!-- Mobile Menu Button -->
+    <button id="menu-btn" class="md:hidden text-3xl focus:outline-none">
+      ☰
+    </button>
+    <Button text="Download" href="#download" class="hidden md:block" />
+  </div>
+
+  <!-- Mobile Menu (hidden by default) -->
+  <div
+    id="mobile-menu"
+    class="hidden md:hidden bg-white border-t border-gray-200 shadow-lg"
+  >
+    <a href="#home" class="block px-4 py-2 hover:bg-gray-100">Home</a>
+    <a href="#features" class="block px-4 py-2 hover:bg-gray-100">Features</a>
+    <a href="#stories" class="block px-4 py-2 hover:bg-gray-100">Stories</a>
+  </div>
+</header>
+
+<script>
+  const navbar = document.getElementById("navbar");
+  window.addEventListener("scroll", () => {
+    if (navbar) {
+      if (window.scrollY > 40) {
+        navbar.classList.remove("md:bg-transparent");
+        navbar.classList.add(
+          "md:bg-white",
+          "shadow",
+          "md:px-4",
+          "px-4",
+          "md:rounded-full"
+        );
+      } else {
+        navbar.classList.remove(
+          "md:bg-white",
+          "shadow",
+          "md:px-4",
+          "md:rounded-full"
+        );
+        navbar.classList.add("md:bg-transparent");
+      }
+    }
+  });
+
+  // Mobile menu toggle
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  if (btn && menu) {
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  }
+</script>

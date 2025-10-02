@@ -1,0 +1,11 @@
+---
+const { text, href, class: parentClass } = Astro.props;
+---
+
+<a
+  href={href}
+  class={`bg-[rgb(15,29,56)] rounded-3xl text-white font-medium py-3.5 px-7 ${parentClass}`}
+  aria-label="button"
+>
+  {text}
+</a>
